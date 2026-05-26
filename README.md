@@ -57,5 +57,5 @@ Model **Deep Learning (Sequential)** berhasil memberikan performa paling optimal
    ```
 
 3. Buka dan jalankan berkas notebook melalui Jupyter Notebook atau Google Colab:
-   * `Scrapping.ipynb` (Untuk pengambilan data ulasan)
+   * `File Scrapping.ipynb` (Untuk pengambilan data ulasan)
    * `Pelatihan model-Copy2.ipynb` (Untuk eksperimen permodelan lengkap)
