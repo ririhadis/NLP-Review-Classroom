@@ -7,7 +7,7 @@ Projek ini melakukan uji coba terhadap tiga jenis ektraksi fitur dan empat jenis
 
 ---
 ### Data Set & Tahap Persiapan Data
-**Data Set** yang digunakan berasal dari scraping data yang dilakukan langsung dari Google Playstore. Data yang sudah di scrapping kemudian disimpan ke dalam file ![classrom_scrap.zip]
+**Data Set** yang digunakan berasal dari scraping data yang dilakukan langsung dari Google Playstore. Data yang sudah di scrapping kemudian disimpan ke dalam file ![fileScrap](classrom_scrap.zip)
 
 Dataset pada projek ini menggunakan komentar sebanyak 101087 baris yang nanti akan dibagi menjadi 3 kelas, yaitu `positif`, `netral` dan `negatif` .
 
