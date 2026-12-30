@@ -93,25 +93,25 @@ Berikut visualisasi polaritas sentiment yang terbentuk:
 
 ![altkata](./data/grafik_kata.png)
 
-Dari visualisasi dapat disimpulkan bahwa pengguna Google Classroom merespon positif dengan adanya aplikasi ini dengan kata *BAGUS* sebagai kata terbanyak yang digunakan dalam komentar. Hal ini dapat merujuk pada penilaian aplikasi yang berguna.
+Dari visualisasi dapat disimpulkan bahwa pengguna Google Classroom merespon positif dengan adanya aplikasi ini dengan kata **BAGUS** sebagai kata terbanyak yang digunakan dalam komentar. Hal ini dapat merujuk pada penilaian aplikasi yang berguna.
 
 ---
 ### Hasil Evaluasi
 
 *Model Machine Learning*
-Berikut hasil akurasi yang didapatkan pada model **Machine Learning** konvensional dengan mengkombinasikan tiga ekstraksi fitur dan empat model **Machine Learning**:
+Berikut hasil akurasi yang didapatkan pada model *Machine Learning* konvensional dengan mengkombinasikan tiga ekstraksi fitur dan empat model *Machine Learning*:
 ![altakurasi](./data/Hasil_evaluasi.png)
 
 Dari hasil akurasi, diurutkan hasil test untuk melihat range dari masing-masing kombinasi:
 ![alttest](./data/tertinggi.png)
 
-Hasil evaluasi menunjukkan bahwa model `Logistic Regression` dengan ekstraksi fitur `BoW` merupakan kombinasi yang stabil untuk projek ini dan tidak menunjukkan **overfitting** maupun **underfitting**.
+Hasil evaluasi menunjukkan bahwa model `Logistic Regression` dengan ekstraksi fitur `BoW` merupakan kombinasi yang stabil untuk projek ini dan tidak menunjukkan *overfitting* maupun *underfitting*.
 
 *Model Deep Learning*
 Berikut hasil evaluasi yang dihasilkan model **Deep Learning**:
 ![althasildl](./data/hasil_dl.png)
 
-Pada model **Deep Learning** model juga menghasilkan evaluasi yang bagus dan tidak menunjukkan **overfitting** maupun **underfitting**.
+Pada model **Deep Learning** model juga menghasilkan evaluasi yang bagus dan tidak menunjukkan *overfitting* maupun *underfitting*.
 
 ---
 
