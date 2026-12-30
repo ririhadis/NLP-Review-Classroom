@@ -49,7 +49,7 @@ clean_df['tanpa_stopword'] = clean_df['teks_token'].apply(filteringText)
 clean_df['teks_akhir'] = clean_df['tanpa_stopword'].apply(toSentence)
 ```
 
-Setelah tahap ini dilakukan, hasilnya disimpan ke dalam ![altdatabersih](data_model_3.zip)
+Setelah tahap ini dilakukan, hasilnya disimpan ke dalam ![databersih](data_model_3.zip)
 
 ---
 ### Pendekatan & Arsitektur Model
