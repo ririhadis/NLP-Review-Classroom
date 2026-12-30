@@ -124,6 +124,7 @@ Berikut tampilan Inference pada model **Machine Learning**
 ![altinference](./data/Inference.png)
 
 Model inference menggunakan `Logistic Regression` dengan ekstraksi fitur `BoW` yang menunjukkan hasil yang stabil.
+
 ---
 
 ### Cara Menjalankan
