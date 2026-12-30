@@ -4,6 +4,7 @@
 Google Classroom merupakan platform pembelajaran daring yang berbasis web dan mobile. Ulasan dari pengguna setelah menggunakan platform ini sangat berguna untuk melihat polaritas sentiment terhadap platform Google Classroom untuk menjadi bahan evaluasi dalam pengembangan platform.
 
 Projek ini melakukan uji coba terhadap tiga jenis ektraksi fitur dan empat jenis model machine learning konvensional, yang akan digabungkan satu sama lain untuk melihat kombinasi fitur dan model yang mana menghasilkan evaluasi yang paling bagus. Selain itu projek ini juga melakukan pengujian pada model deep learning Multi Layer Percepton (MLP).
+
 ---
 ### Data Set & Tahap Persiapan Data
 **Data Set** yang digunakan berasal dari scraping data yang dilakukan langsung dari Google Playstore. Data yang sudah di scrapping kemudian disimpan ke dalam file ![altscrap](classroom_scrap.zip).
@@ -45,7 +46,8 @@ clean_df['teks_token'] = clean_df['teks_slangwords'].apply(tokenisasi_kata)
 
 clean_df['tanpa_stopword'] = clean_df['teks_token'].apply(filteringText)
 
-clean_df['teks_akhir'] = clean_df['tanpa_stopword'].apply(toSentence)```)
+clean_df['teks_akhir'] = clean_df['tanpa_stopword'].apply(toSentence)
+```
 
 Setelah tahap ini dilakukan, hasilnya disimpan ke dalam ![altdatabersih](data_model_3.zip)
 
@@ -70,7 +72,7 @@ model_seq = Sequential([
     Dropout(0.5),
     BatchNormalization(momentum=0.92),
     Dense(3, activation='softmax')])
-   ```
+```
 Pemodelan deep learning ini menggunakan arsitektur **Artificial Neural Network** dengan **Multi-Layer Percepton (MLP)** yang dibangun menggunakan library **TensorFlow (Keras)**
 
 Berikut arti dari susunan layer deep learning
